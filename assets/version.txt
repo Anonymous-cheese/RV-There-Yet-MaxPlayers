@@ -1,0 +1,13 @@
+VSVersionInfo(
+    ffi=FixedFileInfo(filevers=(2,1,1,0), prodvers=(2,1,1,0), OS=0x40004, fileType=1),
+    kids=[
+        StringFileInfo([StringTable("040904B0", [
+            StringStruct("FileDescription", "RV There Yet? Max Player Mod"),
+            StringStruct("FileVersion", "2.1.1"),
+            StringStruct("OriginalFilename", "RV-MaxPlayers.exe"),
+            StringStruct("ProductName", "RV There Yet? Max Player Mod"),
+            StringStruct("ProductVersion", "2.1.1"),
+        ])]),
+        VarFileInfo([VarStruct("Translation", [1033, 1200])]),
+    ],
+)

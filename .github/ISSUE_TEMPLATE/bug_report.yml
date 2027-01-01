@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a problem with the installer or a multiplayer lobby.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      description: Enter the version shown on the GitHub download page, if known.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Describe what you expected and what happened. Include any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the selected player count and whether you were hosting or joining, if relevant.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Game and setup details
+      description: Include your game version, Windows version and other mods if known.
